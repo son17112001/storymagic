@@ -1,0 +1,70 @@
+(function () {
+  var SM = (window.SM = window.SM || {});
+
+  SM.WORDS = {
+    dragon: { emoji: '🐉', type: 'noun', vi: 'con rồng', example: 'The little dragon has tiny wings.' },
+    sunny: { emoji: '☀️', type: 'adjective', vi: 'có nắng', example: 'It is sunny. Let’s play outside!' },
+    key: { emoji: '🔑', type: 'noun', vi: 'chìa khóa', example: 'The key opens the door.' },
+    fly: { emoji: '🦋', type: 'verb', vi: 'bay', example: 'Butterflies fly over the flowers.' },
+    path: { emoji: '🛤️', type: 'noun', vi: 'con đường', example: 'Walk along the path with me.' },
+    follow: { emoji: '👣', type: 'verb', vi: 'đi theo', example: 'Follow me, little duck!' },
+    rainbow: { emoji: '🌈', type: 'noun', vi: 'cầu vồng', example: 'A rainbow comes after the rain.' },
+    candy: { emoji: '🍬', type: 'noun', vi: 'kẹo', example: 'I share my candy with you.' },
+    yellow: { emoji: '💛', type: 'adjective', vi: 'màu vàng', example: 'The banana is yellow.' },
+    cave: { emoji: '⛰️', type: 'noun', vi: 'hang động', example: 'A bear sleeps in the cave.' },
+    crystal: { emoji: '💎', type: 'noun', vi: 'pha lê', example: 'The crystal shines like a star.' },
+    purple: { emoji: '💜', type: 'adjective', vi: 'màu tím', example: 'I love purple grapes.' },
+    door: { emoji: '🚪', type: 'noun', vi: 'cánh cửa', example: 'Knock, knock! Open the door.' },
+    magic: { emoji: '✨', type: 'adjective', vi: 'thần kỳ', example: 'The magic hat is full of rabbits.' },
+    open: { emoji: '🔓', type: 'verb', vi: 'mở', example: 'Open your book, please.' },
+    garden: { emoji: '🌷', type: 'noun', vi: 'khu vườn', example: 'Flowers grow in the garden.' },
+    friend: { emoji: '🤝', type: 'noun', vi: 'người bạn', example: 'My friend makes me laugh.' },
+    happy: { emoji: '😊', type: 'adjective', vi: 'vui vẻ', example: 'I am happy when I sing.' },
+
+    crab: { emoji: '🦀', type: 'noun', vi: 'con cua', example: 'The crab walks side to side.' },
+    boat: { emoji: '⛵', type: 'noun', vi: 'con thuyền', example: 'The boat rocks on the water.' },
+    sea: { emoji: '🌊', type: 'noun', vi: 'biển', example: 'The sea is big and blue.' },
+    fish: { emoji: '🐟', type: 'noun', vi: 'con cá', example: 'The fish swim very fast.' },
+    jump: { emoji: '🤸', type: 'verb', vi: 'nhảy', example: 'Jump as high as you can!' },
+    count: { emoji: '🔢', type: 'verb', vi: 'đếm', example: 'Count the stars with me.' },
+    whale: { emoji: '🐋', type: 'noun', vi: 'cá voi', example: 'The whale sings a long song.' },
+    big: { emoji: '🐘', type: 'adjective', vi: 'to lớn', example: 'An elephant is very big.' },
+    water: { emoji: '💧', type: 'noun', vi: 'nước', example: 'I drink water every day.' },
+    turtle: { emoji: '🐢', type: 'noun', vi: 'con rùa', example: 'The turtle carries her home.' },
+    slow: { emoji: '🐌', type: 'adjective', vi: 'chậm', example: 'The snail is slow but happy.' },
+    green: { emoji: '💚', type: 'adjective', vi: 'màu xanh lá', example: 'Frogs and leaves are green.' },
+    island: { emoji: '🏝️', type: 'noun', vi: 'hòn đảo', example: 'The island has soft white sand.' },
+    tree: { emoji: '🌴', type: 'noun', vi: 'cái cây', example: 'A monkey sits in the tree.' },
+    treasure: { emoji: '💰', type: 'noun', vi: 'kho báu', example: 'Pirates look for treasure.' },
+    shell: { emoji: '🐚', type: 'noun', vi: 'vỏ sò', example: 'I can hear the sea in the shell.' },
+    dance: { emoji: '💃', type: 'verb', vi: 'nhảy múa', example: 'We dance when the music plays.' },
+    sand: { emoji: '🏖️', type: 'noun', vi: 'cát', example: 'We build a castle in the sand.' },
+
+    robot: { emoji: '🤖', type: 'noun', vi: 'người máy', example: 'The robot can beep and dance.' },
+    night: { emoji: '🌃', type: 'noun', vi: 'ban đêm', example: 'Owls wake up at night.' },
+    moon: { emoji: '🌙', type: 'noun', vi: 'mặt trăng', example: 'The moon shines at night.' },
+    rocket: { emoji: '🚀', type: 'noun', vi: 'tên lửa', example: 'The rocket zooms into space.' },
+    loud: { emoji: '📢', type: 'adjective', vi: 'ồn ào', example: 'The drum is very loud.' },
+    up: { emoji: '⬆️', type: 'adverb', vi: 'lên trên', example: 'The balloon goes up, up, up!' },
+    space: { emoji: '🌌', type: 'noun', vi: 'vũ trụ', example: 'Space is full of stars.' },
+    star: { emoji: '⭐', type: 'noun', vi: 'ngôi sao', example: 'I wish upon a star.' },
+    far: { emoji: '🔭', type: 'adjective', vi: 'xa', example: 'The mountain is far away.' },
+    planet: { emoji: '🪐', type: 'noun', vi: 'hành tinh', example: 'Our planet is called Earth.' },
+    ring: { emoji: '💍', type: 'noun', vi: 'cái vòng', example: 'The ring is round and shiny.' },
+    alien: { emoji: '👽', type: 'noun', vi: 'người ngoài hành tinh', example: 'The alien says beep beep!' },
+    comet: { emoji: '☄️', type: 'noun', vi: 'sao chổi', example: 'A comet flies across the sky.' },
+    tail: { emoji: '🦊', type: 'noun', vi: 'cái đuôi', example: 'The fox has a fluffy tail.' },
+    fast: { emoji: '⚡', type: 'adjective', vi: 'nhanh', example: 'A cheetah runs very fast.' },
+    land: { emoji: '🛬', type: 'verb', vi: 'hạ cánh', example: 'The plane will land soon.' },
+    lonely: { emoji: '🥺', type: 'adjective', vi: 'cô đơn', example: 'The puppy is lonely without you.' },
+    hug: { emoji: '🤗', type: 'noun', vi: 'cái ôm', example: 'Give your teddy a big hug.' }
+  };
+
+  SM.BADGES = [
+    { need: 5, name: 'Word Finder', icon: '🥉' },
+    { need: 12, name: 'Word Explorer', icon: '🥈' },
+    { need: 24, name: 'Word Hero', icon: '🥇' },
+    { need: 36, name: 'Word Wizard', icon: '🧙' },
+    { need: 54, name: 'Treasure Master', icon: '👑' }
+  ];
+})();
